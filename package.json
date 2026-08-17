@@ -1,0 +1,21 @@
+{
+  "name": "expense-tracker",
+  "version": "1.0.0",
+  "description": "CLI application to track daily expenses",
+  "main": "app.js",
+  "bin": {
+    "expense-tracker": "./app.js"
+  },
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "keywords": [
+    "cli",
+    "expense",
+    "tracker"
+  ],
+  "license": "MIT"
+}
